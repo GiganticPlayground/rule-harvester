@@ -27,7 +27,7 @@
     "@types/ws": "^8.18.2",
     "rules-js": "github:GiganticPlayground/rules-js#semver:^1.1.1",
     "amqp-cacoon": "github:GiganticPlayground/amqp-cacoon#semver:^3.6.0",
-    "coronado-bridge": "github:GiganticPlayground/coronado-bridge#semver:3.0.0-RC1",
+    "coronado-bridge": "github:GiganticPlayground/coronado-bridge#semver:^3.0.0",
     "lodash": "^4.18.1",
     "log4js": "^6.9.1",
     "mqtt": "^5.16.1",
